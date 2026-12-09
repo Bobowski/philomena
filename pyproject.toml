@@ -5,7 +5,7 @@ description = "A baby monitor: one phone is the camera, the others watch over We
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "litewriter>=0.3.2,<0.4",
+    "litewriter>=0.4.0,<0.5",
     "pywebpush>=2.5.0,<3",
     "segno>=1.6.6,<2",
     "stario>=5.9.0,<6",

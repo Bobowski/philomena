@@ -8,7 +8,7 @@ dependencies = [
     "litewriter>=0.4.0,<0.5",
     "pywebpush>=2.5.0,<3",
     "segno>=1.6.6,<2",
-    "stario>=5.9.0,<6",
+    "stario>=5.10,<6",
 ]
 
 [dependency-groups]
